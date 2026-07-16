@@ -1,0 +1,74 @@
+<svg width="700" height="480" viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradTitle1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="orange"/>
+      <stop offset="100%" stop-color="#ffe600"/>
+    </linearGradient>
+    <linearGradient id="gradTawon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff2d2d"/>
+      <stop offset="50%" stop-color="#ffe600"/>
+      <stop offset="100%" stop-color="#1fa32e"/>
+    </linearGradient>
+    <linearGradient id="gradSub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1fa32e"/>
+      <stop offset="100%" stop-color="#7fff00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer black border -->
+  <rect x="3" y="3" width="694" height="474" rx="6" fill="white" stroke="black" stroke-width="6"/>
+  <!-- thick green border -->
+  <rect x="15" y="15" width="670" height="450" fill="none" stroke="#0a8a1f" stroke-width="14"/>
+
+  <!-- title line 1 -->
+  <text x="350" y="70" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="900" font-size="26"
+        fill="url(#gradTitle1)" stroke="black" stroke-width="0.6" paint-order="stroke fill">
+    Akun Github Campur Campur
+  </text>
+
+  <!-- big cursive title -->
+  <text x="350" y="150" text-anchor="middle" font-family="'Brush Script MT', 'Segoe Script', cursive" font-weight="bold" font-size="72"
+        letter-spacing="8" fill="url(#gradTawon)" stroke="magenta" stroke-width="1.6" paint-order="stroke fill">
+    TAWONEDAN
+  </text>
+
+  <!-- subtitle -->
+  <text x="350" y="225" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-weight="800" font-size="24"
+        fill="url(#gradSub)" stroke="black" stroke-width="0.5" paint-order="stroke fill">
+    Asli Wonokromo
+  </text>
+
+  <!-- icons row -->
+  <g font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="black" text-anchor="middle">
+    <image href="https://cdn-icons-png.flaticon.com/128/1927/1927746.png" x="90" y="270" width="42" height="42"/>
+    <text x="111" y="335">Web Stack</text>
+
+    <image href="https://cdn-icons-png.flaticon.com/128/6347/6347813.png" x="221" y="270" width="42" height="42"/>
+    <text x="242" y="335">IoT</text>
+
+    <image href="https://cdn-icons-png.flaticon.com/128/2780/2780137.png" x="331" y="268" width="46" height="46"/>
+    <text x="354" y="335">Game Dev</text>
+
+    <image href="https://cdn-icons-png.flaticon.com/128/14062/14062426.png" x="467" y="270" width="42" height="42"/>
+    <text x="488" y="335">OOP</text>
+
+    <image href="https://cdn-icons-png.flaticon.com/128/9672/9672250.png" x="577" y="270" width="42" height="42"/>
+    <text x="598" y="335">DB n Cloud</text>
+  </g>
+
+  <!-- tech stack colored list -->
+  <g font-family="Verdana, Arial, sans-serif" font-weight="bold" font-size="17">
+    <text x="350" y="405" text-anchor="middle">
+      <tspan fill="#1abc9c">VUE.JS</tspan><tspan fill="#666" dx="10">•</tspan>
+      <tspan fill="#f39c12" dx="10">DJANGO</tspan><tspan fill="#666" dx="10">•</tspan>
+      <tspan fill="#e74c3c" dx="10">LARAVEL</tspan><tspan fill="#666" dx="10">•</tspan>
+      <tspan fill="#8e44ad" dx="10">STREAMLIT</tspan>
+    </text>
+    <text x="350" y="435" text-anchor="middle">
+      <tspan fill="#3498db">FIREBASE</tspan><tspan fill="#666" dx="10">•</tspan>
+      <tspan fill="#2ecc71" dx="10">MONGO DB</tspan><tspan fill="#666" dx="10">•</tspan>
+      <tspan fill="#e67e22" dx="10">UNITY</tspan><tspan fill="#666" dx="10">•</tspan>
+      <tspan fill="#c0392b" dx="10">ESP32</tspan>
+    </text>
+  </g>
+</svg>
